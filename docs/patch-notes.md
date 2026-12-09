@@ -24,3 +24,4 @@
 - patch 23 — selenium dolphin — json lens
 - patch 24 — selenium dolphin — json lens
 - patch 25 — selenium dolphin — json lens
+- patch 26 — selenium dolphin — json lens

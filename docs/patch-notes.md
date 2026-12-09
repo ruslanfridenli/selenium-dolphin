@@ -50,3 +50,4 @@
 - patch 49 — selenium dolphin — json lens
 - patch 50 — selenium dolphin — json lens
 - patch 51 — selenium dolphin — json lens
+- patch 52 — selenium dolphin — json lens

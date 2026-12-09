@@ -5,3 +5,4 @@
 - patch 4 — selenium dolphin — json lens
 - patch 5 — selenium dolphin — json lens
 - patch 6 — selenium dolphin — json lens
+- patch 7 — selenium dolphin — json lens

@@ -1,2 +1,3 @@
 # patch notes
 - patch 1 — selenium dolphin — json lens
+- patch 2 — selenium dolphin — json lens

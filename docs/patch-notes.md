@@ -63,3 +63,4 @@
 - patch 9 — selenium dolphin — json lens
 - patch 10 — selenium dolphin — json lens
 - patch 11 — selenium dolphin — json lens
+- patch 12 — selenium dolphin — json lens

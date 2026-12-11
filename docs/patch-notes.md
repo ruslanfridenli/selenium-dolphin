@@ -83,3 +83,4 @@
 - patch 29 — selenium dolphin — json lens
 - patch 30 — selenium dolphin — json lens
 - patch 31 — selenium dolphin — json lens
+- patch 32 — selenium dolphin — json lens

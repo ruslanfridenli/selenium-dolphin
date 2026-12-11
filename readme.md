@@ -1,6 +1,6 @@
-# Selenium Dolphin — Json Lens
+# selenium dolphin — json lens
 
-A React-powered JSON workbench: live validation, collapsible tree view, format/minify, key sorting and one-click copy.
+a react-powered json workbench: live validation, collapsible tree view, format/minify, key sorting and one-click copy.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A React-powered JSON workbench: live validation, collapsible tree view, format/m
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20react-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/selenium-dolphin/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/selenium-dolphin/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A React-powered JSON workbench: live validation, collapsible tree view, format/m
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
-- Live JSON validation with error reporting
-- Collapsible interactive tree view
-- Format, minify and sort-keys actions
-- Copy to clipboard
-- Built with React 19
-- English/German interface
+- live json validation with error reporting
+- collapsible interactive tree view
+- format, minify and sort-keys actions
+- copy to clipboard
+- built with react 19
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/selenium-dolphin.git
@@ -40,26 +40,26 @@ cd selenium-dolphin
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Selenium Dolphin — Json Lens
+### selenium dolphin — json lens
 
-Eine React-JSON-Werkbank: Live-Validierung, einklappbare Baumansicht, Formatieren/Minifizieren, Schlüssel-Sortierung und Kopieren per Klick.
+eine react-json-werkbank: live-validierung, einklappbare baumansicht, formatieren/minifizieren, schlüssel-sortierung und kopieren per klick.
 
-### Funktionen
+### funktionen
 
-- Live-JSON-Validierung mit Fehleranzeige
-- Einklappbare interaktive Baumansicht
-- Formatieren, Minifizieren, Schlüssel sortieren
-- In Zwischenablage kopieren
-- Mit React 19 gebaut
-- Englische/deutsche Oberfläche
+- live-json-validierung mit fehleranzeige
+- einklappbare interaktive baumansicht
+- formatieren, minifizieren, schlüssel sortieren
+- in zwischenablage kopieren
+- mit react 19 gebaut
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/selenium-dolphin.git
@@ -67,18 +67,14 @@ cd selenium-dolphin
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
